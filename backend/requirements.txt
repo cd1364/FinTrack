@@ -1,0 +1,8 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+sqlalchemy==2.0.35
+
+# PostgreSQL drivers are intentionally omitted for Phase 1.
+# Install them later when you are ready to enable the database layer.
+# Example later: psycopg2-binary==2.9.9
